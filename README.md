@@ -63,8 +63,3 @@ app/
   Http/Controllers/OrderController.php
 tests/            Unit ve Feature testleri
 ```
-
-## Güvenlik notu
-
-Depoda parola, API anahtarı veya kişisel bilgi yoktur. `.env` dosyası paylaşılmaz;
-`.env.example` kullanılır. Ödeme ve bildirim servisleri simülasyondur.
