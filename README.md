@@ -24,6 +24,7 @@ dosyasındadır; `tests/Unit/ComparisonTest.php` iki çözümün aynı sonucu ve
 ## Kurulum ve çalıştırma
 
 ```bash
+mkdir -p bootstrap/cache storage/logs storage/app storage/framework/cache/data storage/framework/sessions storage/framework/views
 composer install
 cp .env.example .env
 php artisan key:generate
